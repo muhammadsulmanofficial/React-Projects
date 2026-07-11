@@ -1,0 +1,49 @@
+ .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: left;
+  }
+  
+  .table th, .table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    font-family: sans-serif;
+  }
+  
+  .table th{
+    background-color: grey;
+  }
+  
+  .table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .pagination {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+  .pagination button {
+    background-color: #fff021;
+    color: black;
+    border: none;
+    padding: 5px 10px;
+    margin: 20px 5px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .pagination button:disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+  }
+  .pagination button.active {
+    background-color: #0711a1; /* Change to your preferred color */
+    color: white;
+  }
+  .center {
+    text-align:center;
+  }

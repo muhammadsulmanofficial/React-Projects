@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+  font-family: "Poppins",sans-serif;
+}
+.weather-container {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #addbf8;
+  border-radius: 8px;
+  text-align: center;
+}
+.weather-info {
+  margin-top: 20px;
+}
+.error {
+  color: red;
+}
+input {
+  padding: 15px;
+  outline: none;
+  font-size: 22px;
+  border: 1px solid blue;
+  border-radius: 8px;
+}
+input::placeholder {
+  font-size: 18px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  background-color: rgba(66, 66, 255, 0.719);
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: rgba(20, 20, 255, 0.719);
+}
