@@ -1,5 +1,7 @@
 # ⚛️ React Projects
 
+Hi, I'm Muhammad Sulman.
+
 Welcome to my **React Projects** repository!
 
 This repository contains a collection of projects built while learning and practicing **React.js**. The projects focus on building reusable components, managing application state, working with APIs, creating responsive user interfaces, and solving real-world frontend problems.
