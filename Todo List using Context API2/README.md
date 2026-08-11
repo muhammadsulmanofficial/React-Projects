@@ -1,11 +1,11 @@
- # Manage Your Todos
+# Manage Your Todos
 
-🌐 **Live Demo:** [YOUR-LIVE-LINK](YOUR-LIVE-LINK)
+🌐 **Live Demo:** https://sulman-todo-list.vercel.app/
 
 ## Todo App Screenshot
 
 <p align="center">
-  <img src="./project-screenshot.png" alt="Agency.AI Light Preview" width="900"/>
+<img src="./project-screenshot.png" alt="Manage Your Todos Preview" width="900"/>
 </p>
 
 ---
@@ -14,7 +14,7 @@
 
 Manage Your Todos is a simple and responsive Todo application built with **React.js** and **Vite**.
 
-The project allows users to add, edit, update, delete, and complete their tasks through a clean and easy-to-use interface.
+The project allows users to add, edit, update, delete, and complete their tasks through a clean and easy-to-use interface. Tasks are stored using **LocalStorage**, allowing them to remain available after refreshing the page.
 
 ## ✨ Features
 
@@ -25,6 +25,7 @@ The project allows users to add, edit, update, delete, and complete their tasks 
 * Mark Tasks as Completed
 * Checkbox-Based Task Completion
 * Line-Through Completed Tasks
+* Persistent Data with LocalStorage
 * Responsive Design
 * Clean and Simple User Interface
 
@@ -35,6 +36,10 @@ The project allows users to add, edit, update, delete, and complete their tasks 
 * React.js
 * JavaScript
 * CSS
+
+### Data Storage
+
+* LocalStorage
 
 ### Tools
 
@@ -58,6 +63,8 @@ During this project I improved my understanding of:
 * Updating Existing Data
 * Conditional Rendering
 * Checkbox Functionality
+* LocalStorage
+* Data Persistence
 * Dynamic UI Updates
 
 ## 👨‍💻 Author
